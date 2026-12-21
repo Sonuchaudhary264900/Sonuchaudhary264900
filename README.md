@@ -1,4 +1,4 @@
-<img src="header.svg" alt="Machines that do India's daily work. GigaMind Technologies: robotics, AI and automation." width="100%">
+<img src="https://github.com/user-attachments/assets/d93ff011-6c3a-4a93-aa78-30959a4b03a7" alt="Sonu Chaudhary, Founder & MD, GigaMind Technologies. Robotics, AI, automation." width="100%">
 
 # Hi, I'm Sonu Chaudhary
 
