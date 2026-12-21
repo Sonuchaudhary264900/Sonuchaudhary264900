@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Machines that do India's daily work. GigaMind Technologies: robotics, AI and automation.">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#12121f"/><stop offset="1" stop-color="#1a2238"/></linearGradient><linearGradient id="r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0ea5a5" stop-opacity="0"/><stop offset=".5" stop-color="#0ea5a5"/></linearGradient></defs>
+<rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+<text x="64" y="118" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="54" fill="#f4efe8">Machines that do</text>
+<text x="64" y="180" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="54" fill="#f4efe8">India's <tspan fill="#d4a574" font-style="italic">daily work.</tspan></text>
+<text x="66" y="232" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" fill="#cfd1dd">GigaMind Technologies  |  Robotics, AI and automation</text>
+<rect x="600" y="47" width="600" height="6" fill="url(#r)"/>
+<rect x="949" y="32" width="66" height="36" rx="5" fill="#14142a" stroke="#0ea5a5" stroke-width="2.5"/>
+<circle cx="967" cy="50" r="4" fill="#0ea5a5"/><circle cx="997" cy="50" r="4" fill="#0ea5a5"/>
+<g><rect x="979" y="68" width="6" height="66" fill="#0ea5a5"/><rect x="965" y="132" width="34" height="9" rx="3" fill="#0ea5a5"/></g>
+<circle cx="982" cy="208" r="54" fill="none" stroke="#d4a574" stroke-width="5"/><circle cx="982" cy="208" r="39" fill="none" stroke="#d4a574" stroke-opacity=".5" stroke-width="2"/><circle cx="982" cy="208" r="5" fill="#d4a574"/>
+<circle cx="1098" cy="208" r="20" fill="none" stroke="#0ea5a5" stroke-opacity=".7" stroke-width="2.5"/>
+</svg>
